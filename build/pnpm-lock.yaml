@@ -10,7 +10,7 @@ importers:
     dependencies:
       js-yaml:
         specifier: ^3.14.1
-        version: 3.14.2
+        version: 3.15.0
 
 packages:
 
@@ -22,8 +22,8 @@ packages:
     engines: {node: '>=4'}
     hasBin: true
 
-  js-yaml@3.14.2:
-    resolution: {integrity: sha512-PMSmkqxr106Xa156c2M265Z+FTrPl+oxd/rgOQy2tijQeK5TxQ43psO1ZCwhVOSdnn+RzkzlRz/eY4BgJBYVpg==}
+  js-yaml@3.15.0:
+    resolution: {integrity: sha512-ttBQIIQPDeLjpPOohtUdXuXUVoA2uIB6fEH9HyJ7234s5mBJ5wTx20njxplLZQgLaOfpmPQA7X2t5AX6tIPbog==}
     hasBin: true
 
   sprintf-js@1.0.3:
@@ -37,7 +37,7 @@ snapshots:
 
   esprima@4.0.1: {}
 
-  js-yaml@3.14.2:
+  js-yaml@3.15.0:
     dependencies:
       argparse: 1.0.10
       esprima: 4.0.1
